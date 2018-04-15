@@ -2,9 +2,9 @@
 ## Datos climatológicos de España
 Scraping de valores  climatológicos (propiedad de **AEMET**-Agencia Estatal de Meteorología), de España en el periodo 1981-2010. 
 Incluye los siguientes campos:
-Com     Comunidad a la que corresponden los datos
-Esta    Estacion donde se han medido los datos 
-Mes     Mes al que corresponden los datos
+..*Com     Comunidad a la que corresponden los datos
+..*Esta    Estacion donde se han medido los datos 
+..*Mes     Mes al que corresponden los datos
 T 	Temperatura media mensual/anual (°C)
 TM 	Media mensual/anual de las temperaturas máximas diarias (°C)
 Tm 	Media mensual/anual de las temperaturas mínimas diarias (°C)
